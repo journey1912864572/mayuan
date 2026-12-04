@@ -26,3 +26,5 @@
 .quiz-footer .skip{font-size:13px;padding:5px}
 @media(min-width:900px) and (orientation:landscape){.quiz-shell{align-items:stretch}.quiz-main{height:100dvh}.quiz-top{padding-left:18px;padding-right:18px}.quiz-body{padding-left:20px;padding-right:20px}.quiz-footer{padding-left:20px;padding-right:20px}}
 @media(max-height:520px){.quiz-top .row{min-height:38px}.quiz-top .icon,.quiz-card-link{min-height:38px}.quiz-body{padding-top:3px;padding-bottom:2px}.quiz-body .stem{margin:2px 0 4px}.quiz-footer{padding-top:3px;padding-bottom:calc(3px + env(safe-area-inset-bottom))}.quiz-footer button{min-height:36px}}
+
+.wrong-export-row{gap:9px;justify-content:flex-start;cursor:pointer}.wrong-export-row .grow{font-size:14px}.wrong-export-row input{flex:none}.wrong-export-row:has(input:disabled){opacity:.55;cursor:default}.wrong-export-chapters{border-top:1px solid var(--line)}
