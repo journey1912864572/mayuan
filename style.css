@@ -31,3 +31,5 @@
 
 /* Horizontal question paging, while retaining vertical reading for long questions. */
 .quiz-body{touch-action:pan-y pinch-zoom;overscroll-behavior-x:contain}.quiz-footer .secondary{flex:1;min-width:0}.quiz-footer .primary{flex:1.25;min-width:0}
+
+.quiz-position{font-size:calc(var(--qfont)*.84);font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink)}
